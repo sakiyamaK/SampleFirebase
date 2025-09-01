@@ -1,0 +1,773 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B6A0C7342E63E9D4003B2E72 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = B6A0C7332E63E9D4003B2E72 /* GoogleSignInSwift */; };
+		B6A0C7FB2E644E99003B2E72 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6A0C7FA2E644E99003B2E72 /* GoogleService-Info.plist */; };
+		B6E20B942E5FF56500E50132 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20B932E5FF56500E50132 /* FirebaseAnalytics */; };
+		B6E20B962E5FF56500E50132 /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20B952E5FF56500E50132 /* FirebaseAnalyticsCore */; };
+		B6E20B982E5FF56500E50132 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20B972E5FF56500E50132 /* FirebaseAnalyticsIdentitySupport */; };
+		B6E20B9A2E5FF56500E50132 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20B992E5FF56500E50132 /* FirebaseAppCheck */; };
+		B6E20B9C2E5FF56500E50132 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20B9B2E5FF56500E50132 /* FirebaseAuth */; };
+		B6E20B9E2E5FF56500E50132 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20B9D2E5FF56500E50132 /* FirebaseCore */; };
+		B6E20BA02E5FF56500E50132 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20B9F2E5FF56500E50132 /* FirebaseCrashlytics */; };
+		B6E20BA22E5FF56500E50132 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20BA12E5FF56500E50132 /* FirebaseDatabase */; };
+		B6E20BA42E5FF56500E50132 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20BA32E5FF56500E50132 /* FirebaseFirestore */; };
+		B6E20BA62E5FF56500E50132 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20BA52E5FF56500E50132 /* FirebaseMessaging */; };
+		B6E20BA82E5FF56500E50132 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20BA72E5FF56500E50132 /* FirebaseRemoteConfig */; };
+		B6E20BAA2E5FF56500E50132 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = B6E20BA92E5FF56500E50132 /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B6E20B762E5FF51B00E50132 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B6E20B5C2E5FF51900E50132 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B6E20B632E5FF51900E50132;
+			remoteInfo = SampleFirebase;
+		};
+		B6E20B802E5FF51B00E50132 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B6E20B5C2E5FF51900E50132 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B6E20B632E5FF51900E50132;
+			remoteInfo = SampleFirebase;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B6A0C7FA2E644E99003B2E72 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		B6E20B642E5FF51900E50132 /* SampleFirebase.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SampleFirebase.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B6E20B752E5FF51B00E50132 /* SampleFirebaseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SampleFirebaseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B6E20B7F2E5FF51B00E50132 /* SampleFirebaseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SampleFirebaseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B6A0C7E32E63FDEF003B2E72 /* Exceptions for "SampleFirebase" folder in "SampleFirebase" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B6E20B632E5FF51900E50132 /* SampleFirebase */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B6E20B662E5FF51900E50132 /* SampleFirebase */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B6A0C7E32E63FDEF003B2E72 /* Exceptions for "SampleFirebase" folder in "SampleFirebase" target */,
+			);
+			path = SampleFirebase;
+			sourceTree = "<group>";
+		};
+		B6E20B782E5FF51B00E50132 /* SampleFirebaseTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SampleFirebaseTests;
+			sourceTree = "<group>";
+		};
+		B6E20B822E5FF51B00E50132 /* SampleFirebaseUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SampleFirebaseUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B6E20B612E5FF51900E50132 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6E20BA82E5FF56500E50132 /* FirebaseRemoteConfig in Frameworks */,
+				B6E20B9A2E5FF56500E50132 /* FirebaseAppCheck in Frameworks */,
+				B6E20B9C2E5FF56500E50132 /* FirebaseAuth in Frameworks */,
+				B6E20BA62E5FF56500E50132 /* FirebaseMessaging in Frameworks */,
+				B6E20B942E5FF56500E50132 /* FirebaseAnalytics in Frameworks */,
+				B6A0C7342E63E9D4003B2E72 /* GoogleSignInSwift in Frameworks */,
+				B6E20BAA2E5FF56500E50132 /* FirebaseStorage in Frameworks */,
+				B6E20BA02E5FF56500E50132 /* FirebaseCrashlytics in Frameworks */,
+				B6E20B962E5FF56500E50132 /* FirebaseAnalyticsCore in Frameworks */,
+				B6E20BA42E5FF56500E50132 /* FirebaseFirestore in Frameworks */,
+				B6E20B9E2E5FF56500E50132 /* FirebaseCore in Frameworks */,
+				B6E20BA22E5FF56500E50132 /* FirebaseDatabase in Frameworks */,
+				B6E20B982E5FF56500E50132 /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6E20B722E5FF51B00E50132 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6E20B7C2E5FF51B00E50132 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B6E20B5B2E5FF51900E50132 = {
+			isa = PBXGroup;
+			children = (
+				B6E20B662E5FF51900E50132 /* SampleFirebase */,
+				B6E20B782E5FF51B00E50132 /* SampleFirebaseTests */,
+				B6E20B822E5FF51B00E50132 /* SampleFirebaseUITests */,
+				B6E20B652E5FF51900E50132 /* Products */,
+				B6A0C7FA2E644E99003B2E72 /* GoogleService-Info.plist */,
+			);
+			sourceTree = "<group>";
+		};
+		B6E20B652E5FF51900E50132 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B6E20B642E5FF51900E50132 /* SampleFirebase.app */,
+				B6E20B752E5FF51B00E50132 /* SampleFirebaseTests.xctest */,
+				B6E20B7F2E5FF51B00E50132 /* SampleFirebaseUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B6E20B632E5FF51900E50132 /* SampleFirebase */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6E20B892E5FF51B00E50132 /* Build configuration list for PBXNativeTarget "SampleFirebase" */;
+			buildPhases = (
+				B6E20B602E5FF51900E50132 /* Sources */,
+				B6E20B612E5FF51900E50132 /* Frameworks */,
+				B6E20B622E5FF51900E50132 /* Resources */,
+				B6E20BBB2E6008BE00E50132 /* Firebase Crash Log */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B6E20B662E5FF51900E50132 /* SampleFirebase */,
+			);
+			name = SampleFirebase;
+			packageProductDependencies = (
+				B6E20B932E5FF56500E50132 /* FirebaseAnalytics */,
+				B6E20B952E5FF56500E50132 /* FirebaseAnalyticsCore */,
+				B6E20B972E5FF56500E50132 /* FirebaseAnalyticsIdentitySupport */,
+				B6E20B992E5FF56500E50132 /* FirebaseAppCheck */,
+				B6E20B9B2E5FF56500E50132 /* FirebaseAuth */,
+				B6E20B9D2E5FF56500E50132 /* FirebaseCore */,
+				B6E20B9F2E5FF56500E50132 /* FirebaseCrashlytics */,
+				B6E20BA12E5FF56500E50132 /* FirebaseDatabase */,
+				B6E20BA32E5FF56500E50132 /* FirebaseFirestore */,
+				B6E20BA52E5FF56500E50132 /* FirebaseMessaging */,
+				B6E20BA72E5FF56500E50132 /* FirebaseRemoteConfig */,
+				B6E20BA92E5FF56500E50132 /* FirebaseStorage */,
+				B6A0C7332E63E9D4003B2E72 /* GoogleSignInSwift */,
+			);
+			productName = SampleFirebase;
+			productReference = B6E20B642E5FF51900E50132 /* SampleFirebase.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B6E20B742E5FF51B00E50132 /* SampleFirebaseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6E20B8C2E5FF51B00E50132 /* Build configuration list for PBXNativeTarget "SampleFirebaseTests" */;
+			buildPhases = (
+				B6E20B712E5FF51B00E50132 /* Sources */,
+				B6E20B722E5FF51B00E50132 /* Frameworks */,
+				B6E20B732E5FF51B00E50132 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B6E20B772E5FF51B00E50132 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B6E20B782E5FF51B00E50132 /* SampleFirebaseTests */,
+			);
+			name = SampleFirebaseTests;
+			packageProductDependencies = (
+			);
+			productName = SampleFirebaseTests;
+			productReference = B6E20B752E5FF51B00E50132 /* SampleFirebaseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B6E20B7E2E5FF51B00E50132 /* SampleFirebaseUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6E20B8F2E5FF51B00E50132 /* Build configuration list for PBXNativeTarget "SampleFirebaseUITests" */;
+			buildPhases = (
+				B6E20B7B2E5FF51B00E50132 /* Sources */,
+				B6E20B7C2E5FF51B00E50132 /* Frameworks */,
+				B6E20B7D2E5FF51B00E50132 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B6E20B812E5FF51B00E50132 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B6E20B822E5FF51B00E50132 /* SampleFirebaseUITests */,
+			);
+			name = SampleFirebaseUITests;
+			packageProductDependencies = (
+			);
+			productName = SampleFirebaseUITests;
+			productReference = B6E20B7F2E5FF51B00E50132 /* SampleFirebaseUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B6E20B5C2E5FF51900E50132 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					B6E20B632E5FF51900E50132 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					B6E20B742E5FF51B00E50132 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B6E20B632E5FF51900E50132;
+					};
+					B6E20B7E2E5FF51B00E50132 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B6E20B632E5FF51900E50132;
+					};
+				};
+			};
+			buildConfigurationList = B6E20B5F2E5FF51900E50132 /* Build configuration list for PBXProject "SampleFirebase" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B6E20B5B2E5FF51900E50132;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				B6A0C7322E63E9D4003B2E72 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B6E20B652E5FF51900E50132 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B6E20B632E5FF51900E50132 /* SampleFirebase */,
+				B6E20B742E5FF51B00E50132 /* SampleFirebaseTests */,
+				B6E20B7E2E5FF51B00E50132 /* SampleFirebaseUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B6E20B622E5FF51900E50132 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6A0C7FB2E644E99003B2E72 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6E20B732E5FF51B00E50132 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6E20B7D2E5FF51B00E50132 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		B6E20BBB2E6008BE00E50132 /* Firebase Crash Log */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${PRODUCT_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist",
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist",
+				"$(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${PRODUCT_NAME}.debug.dylib",
+			);
+			name = "Firebase Crash Log";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${BUILD_DIR%/Build/*}/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B6E20B602E5FF51900E50132 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6E20B712E5FF51B00E50132 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6E20B7B2E5FF51B00E50132 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B6E20B772E5FF51B00E50132 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B6E20B632E5FF51900E50132 /* SampleFirebase */;
+			targetProxy = B6E20B762E5FF51B00E50132 /* PBXContainerItemProxy */;
+		};
+		B6E20B812E5FF51B00E50132 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B6E20B632E5FF51900E50132 /* SampleFirebase */;
+			targetProxy = B6E20B802E5FF51B00E50132 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B6E20B872E5FF51B00E50132 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B6E20B882E5FF51B00E50132 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B6E20B8A2E5FF51B00E50132 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SampleFirebase/SampleFirebase.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_ASSET_PATHS = "\"SampleFirebase/Preview Content\"";
+				DEVELOPMENT_TEAM = 4295L2DWK5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SampleFirebase/Info.plist;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sakiyamK.SampleFirebase;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.2;
+			};
+			name = Debug;
+		};
+		B6E20B8B2E5FF51B00E50132 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SampleFirebase/SampleFirebase.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"SampleFirebase/Preview Content\"";
+				DEVELOPMENT_TEAM = 4295L2DWK5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SampleFirebase/Info.plist;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sakiyamK.SampleFirebase;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.2;
+			};
+			name = Release;
+		};
+		B6E20B8D2E5FF51B00E50132 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sakiyamK.SampleFirebaseTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SampleFirebase.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SampleFirebase";
+				XROS_DEPLOYMENT_TARGET = 2.2;
+			};
+			name = Debug;
+		};
+		B6E20B8E2E5FF51B00E50132 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sakiyamK.SampleFirebaseTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SampleFirebase.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SampleFirebase";
+				XROS_DEPLOYMENT_TARGET = 2.2;
+			};
+			name = Release;
+		};
+		B6E20B902E5FF51B00E50132 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sakiyamK.SampleFirebaseUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = SampleFirebase;
+				XROS_DEPLOYMENT_TARGET = 2.2;
+			};
+			name = Debug;
+		};
+		B6E20B912E5FF51B00E50132 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sakiyamK.SampleFirebaseUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = SampleFirebase;
+				XROS_DEPLOYMENT_TARGET = 2.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B6E20B5F2E5FF51900E50132 /* Build configuration list for PBXProject "SampleFirebase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6E20B872E5FF51B00E50132 /* Debug */,
+				B6E20B882E5FF51B00E50132 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B6E20B892E5FF51B00E50132 /* Build configuration list for PBXNativeTarget "SampleFirebase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6E20B8A2E5FF51B00E50132 /* Debug */,
+				B6E20B8B2E5FF51B00E50132 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B6E20B8C2E5FF51B00E50132 /* Build configuration list for PBXNativeTarget "SampleFirebaseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6E20B8D2E5FF51B00E50132 /* Debug */,
+				B6E20B8E2E5FF51B00E50132 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B6E20B8F2E5FF51B00E50132 /* Build configuration list for PBXNativeTarget "SampleFirebaseUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6E20B902E5FF51B00E50132 /* Debug */,
+				B6E20B912E5FF51B00E50132 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B6A0C7322E63E9D4003B2E72 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+		B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B6A0C7332E63E9D4003B2E72 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6A0C7322E63E9D4003B2E72 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		B6E20B932E5FF56500E50132 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		B6E20B952E5FF56500E50132 /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		B6E20B972E5FF56500E50132 /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		B6E20B992E5FF56500E50132 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		B6E20B9B2E5FF56500E50132 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		B6E20B9D2E5FF56500E50132 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		B6E20B9F2E5FF56500E50132 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		B6E20BA12E5FF56500E50132 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		B6E20BA32E5FF56500E50132 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		B6E20BA52E5FF56500E50132 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		B6E20BA72E5FF56500E50132 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		B6E20BA92E5FF56500E50132 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B6E20B922E5FF56500E50132 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B6E20B5C2E5FF51900E50132 /* Project object */;
+}
